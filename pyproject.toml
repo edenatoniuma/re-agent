@@ -1,5 +1,5 @@
 [project]
-name = "my-project"
+name = "re-agent"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -18,8 +18,19 @@ dependencies = [
 ]
 
 [project.scripts]
-my-project = "my_project:main"
+re-agent = "re_agent:main"
 
 [build-system]
 requires = ["uv_build>=0.12.23,<0.13.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.7",
+]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
